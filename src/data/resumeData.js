@@ -118,7 +118,7 @@ export const resumeData = {
       description: "加入內部孵化團隊 Incubation Team，參與密碼管理器、隨身碟防護與工控離線掃毒等新產品線從零到一的開發與驗證。",
       achievements: [
         "參與 某公司 密碼管理器研發測試，涵蓋 Windows、Mac、iOS、Android 與瀏覽器擴充功能",
-        "負責 TMUS（某公司 USB Security）隨身碟防護產品線測試，包含 AutoRun 自啟動保護，以及與創見（Transcend）合作、取得專利的 Read/Write 保護版本",
+        "負責 某公司 USB Security隨身碟防護產品線測試，包含 AutoRun 自啟動保護，以及與創見（Transcend）合作、取得專利的 Read/Write 保護版本",
         "測試 Portable Security 工控環境 USB 離線掃毒工具與主控台結果回收流程",
         "在新創環境中快速迭代，累積敏捷開發實戰經驗",
       ],
@@ -458,12 +458,12 @@ export const resumeData = {
     },
     {
       slug: "usb-security",
-      name: "TMUS（某公司 USB Security）",
+      name: "某公司 USB Security",
       experienceId: 6,
       roles: ["QA"],
       summary: "專門保護隨身碟的產品線，插入電腦時透過 AutoRun 自動啟動，保護隨身碟不受惡意程式感染；與創見（Transcend）合作的 Read/Write 保護版本取得專利。",
       highlights: [
-        "負責 TMUS 產品線的品質驗證",
+        "負責 USB Security 產品線的品質驗證",
         "驗證透過 AutoRun 自啟動的隨身碟保護機制",
         "測試與創見（Transcend）合作的版本，驗證隨身碟 Read/Write 保護功能，該版本取得專利",
       ],
