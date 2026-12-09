@@ -22,7 +22,7 @@ export const resumeData = {
 
 十多年的品質工程背景，讓我在開發時同樣重視測試策略、自動化與產品穩定性。曾帶領 QA 團隊驗證網路行為分析產品，建立以 ML 模型為基礎的自動化驗證框架，並與資料科學團隊共同制定模型效能評估標準，有效降低誤判率與資安風險。
 
-碩士畢業於成大資管所，主修智慧型系統與資料探勘，研究以 SVM 與基因演算法降低入侵偵測系統的誤判率，這也是我持續投入 AI 與資安交會領域的起點。重視跨部門溝通與團隊協作，樂於面對新技術與新挑戰。`,
+碩士畢業於台南某國立大學資管所，主修智慧型系統與資料探勘，研究以 SVM 與基因演算法降低入侵偵測系統的誤判率，這也是我持續投入 AI 與資安交會領域的起點。重視跨部門溝通與團隊協作，樂於面對新技術與新挑戰。`,
   },
 
   // ---- 工作經歷 ----
@@ -218,9 +218,9 @@ export const resumeData = {
     {
       id: 4,
       name: "SVM + GA 入侵偵測系統研究",
-      description: "成大資管所碩士研究題目：應用支援向量機（SVM）及基因演算法（GA）改善入侵偵測系統誤判率，降低企業誤判所引發的成本。",
+      description: "台南某國立大學資管所碩士研究題目：應用支援向量機（SVM）及基因演算法（GA）改善入侵偵測系統誤判率，降低企業誤判所引發的成本。",
       image: null,
-      tags: ["SVM", "Genetic Algorithm", "IDS", "Data Mining", "成大資管所"],
+      tags: ["SVM", "Genetic Algorithm", "IDS", "Data Mining", "台南某國立大學資管所"],
       github: "",
       demo: "",
       featured: false,
@@ -599,7 +599,7 @@ export const resumeData = {
   education: [
     {
       id: 1,
-      school: "國立成功大學",
+      school: "台南某國立大學",
       degree: "資訊管理研究所 碩士",
       period: "2005 — 2006",
       location: "台南",
@@ -612,7 +612,7 @@ export const resumeData = {
     },
     {
       id: 2,
-      school: "國立台灣科技大學",
+      school: "台北某國立科技大學",
       degree: "資訊管理系 二技",
       period: "2003 — 2004",
       location: "台北",
@@ -626,7 +626,7 @@ export const resumeData = {
     },
     {
       id: 3,
-      school: "台中技術學院",
+      school: "台中某國立技術學院（已升格科技大學）",
       degree: "資訊管理系 五專",
       period: "1997 — 2003",
       location: "台中",
