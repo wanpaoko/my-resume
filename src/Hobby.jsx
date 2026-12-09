@@ -314,14 +314,14 @@ export function HobbyPage() {
           </div>
         ))}
         <div className="stat total">
-          <div className="total-icon" aria-hidden="true">🌏</div>
-          <div className="stat-value">{hobbies.travel.countries} <span className="unit">國</span></div>
-          <div className="muted small">旅遊國家</div>
-        </div>
-        <div className="stat total">
           <div className="total-icon" aria-hidden="true">⛰️</div>
           <div className="stat-value">{hobbies.taiwanXiaobaiyue.length} <span className="unit">座</span></div>
           <div className="muted small">台灣小百岳</div>
+        </div>
+        <div className="stat total">
+          <div className="total-icon" aria-hidden="true">🌏</div>
+          <div className="stat-value">{hobbies.travel.countries} <span className="unit">國</span></div>
+          <div className="muted small">旅遊國家</div>
         </div>
       </div>
       <div className="stats">
