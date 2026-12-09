@@ -6,8 +6,6 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "build:hobby": "vite build --mode hobby",
-    "deploy:hobby": "npm run build:hobby && cd dist-hobby && touch .nojekyll && git init -q -b main && git add -A && git commit -qm \"Deploy hobby page\" && git push -f https://github.com/wanpaoko/hobby.git main",
     "preview": "vite preview"
   },
   "dependencies": {

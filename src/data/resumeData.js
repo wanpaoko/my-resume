@@ -519,21 +519,6 @@ export const resumeData = {
       color: "#3f6e8c",
     },
     {
-      slug: "hobby-log",
-      year: "2026",
-      name: "Hobby Log 興趣紀錄",
-      summary: "記錄跑步、單車、游泳與旅行的個人興趣頁，與履歷共用資料模組，獨立打包部署到 GitHub Pages。",
-      highlights: [
-        "跑步與單車累積里程、游泳池清單與旅行足跡統一以資料檔管理",
-        "以日本都道府縣地圖呈現旅行足跡",
-        "Vite 多模式建置，從同一個 repo 輸出履歷與興趣兩個獨立網站",
-      ],
-      tags: ["React", "Vite", "SVG", "GitHub Pages"],
-      github: "https://github.com/wanpaoko/my-resume/tree/main/hobby",
-      demo: "https://wanpaoko.github.io/hobby/",
-      color: "#7a6a9a",
-    },
-    {
       slug: "line-notify",
       year: "2025",
       name: "LINE 自動化推播腳本集",

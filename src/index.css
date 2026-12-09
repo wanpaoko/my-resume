@@ -207,7 +207,6 @@ footer { text-align: center; margin-top: 28px; }
 .fold-head { width: 100%; background: none; border: none; padding: 10px 12px; text-align: left; color: inherit; }
 .fold-body { padding: 0 12px 12px; }
 
-.page-wide { max-width: 1400px; }
 /* 旅遊：制縣等級方格地圖 */
 .layout-travel { grid-template-columns: 2.2fr 1fr; }
 @media (max-width: 860px) { .layout-travel { grid-template-columns: 1fr; } }
