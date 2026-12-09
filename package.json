@@ -1,0 +1,22 @@
+{
+  "name": "my-resume",
+  "version": "1.0.0",
+  "description": "Personal Resume Website",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:hobby": "vite build --mode hobby",
+    "deploy:hobby": "npm run build:hobby && cd dist-hobby && touch .nojekyll && git init -q -b main && git add -A && git commit -qm \"Deploy hobby page\" && git push -f https://github.com/wanpaoko/hobby.git main",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "framer-motion": "^11.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.0.0"
+  }
+}
