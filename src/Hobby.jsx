@@ -58,10 +58,9 @@ function Freediving() {
       {intro && <p className="bio">{intro}</p>}
       <div className="pool-regions">
         {[...byArea].map(([area, spots]) => (
-          <div key={area}>
-            <div className="row-head"><strong>{area}</strong><span className="period">{spots.length}</span></div>
+          <Fold key={area} title={area} count={spots.length}>
             <div className="pool-chips">{spots.map((s) => <span key={s} className="pool">{s}</span>)}</div>
-          </div>
+          </Fold>
         ))}
       </div>
     </section>
@@ -337,13 +336,9 @@ export function HobbyPage() {
         </div>
         <div className="col">
           <Running />
+          {(hobbies.freediving.intro || hobbies.freediving.records.length > 0) && <Freediving />}
         </div>
       </div>
-      {(hobbies.freediving.intro || hobbies.freediving.records.length > 0) && (
-        <div className="hobby-full">
-          <Freediving />
-        </div>
-      )}
       <div className="hobby-full layout layout-travel">
         <Travel />
         <ToyokoInn />
