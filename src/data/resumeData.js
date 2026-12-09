@@ -504,6 +504,7 @@ export const resumeData = {
   sideProjects: [
     {
       slug: "news-intent-extension",
+      year: "2025",
       name: "News Intent 新聞意圖判讀",
       summary: "自動判讀中文新聞文章意圖的 Chrome 擴充功能，在標題前標示政治立場、釣魚標題與假新聞風險，並可選用 LLM 深入判讀。",
       highlights: [
@@ -519,6 +520,7 @@ export const resumeData = {
     },
     {
       slug: "hobby-log",
+      year: "2026",
       name: "Hobby Log 興趣紀錄",
       summary: "記錄跑步、單車、游泳與旅行的個人興趣頁，與履歷共用資料模組，獨立打包部署到 GitHub Pages。",
       highlights: [
@@ -533,6 +535,7 @@ export const resumeData = {
     },
     {
       slug: "line-notify",
+      year: "2025",
       name: "LINE 自動化推播腳本集",
       summary: "結合 Gemini API（含 Google Search 即時搜尋）與 LINE Messaging API 的 Python 自動化腳本集，每天自動推播 AI／股市新聞摘要、回饋率監控、生日祝福與賽事報名通知。",
       highlights: [
@@ -549,6 +552,7 @@ export const resumeData = {
     },
     {
       slug: "website-header-checker",
+      year: "2026",
       name: "Web Server & Backend Security Auditor",
       summary: "Chrome 擴充功能（Manifest V3），瀏覽網頁時被動辨識網站的伺服器與後端技術，比對已知重大 CVE 與 EOL 狀態並即時提醒。",
       highlights: [
@@ -563,6 +567,7 @@ export const resumeData = {
     },
     {
       slug: "prompt-injection-detector",
+      year: "2025",
       name: "Prompt Injection Detector",
       summary: "瀏覽器擴充功能，網頁載入時自動掃描頁面文字，偵測潛在的 Prompt Injection 攻擊語句。",
       highlights: [
@@ -577,6 +582,7 @@ export const resumeData = {
     },
     {
       slug: "repo-picks",
+      year: "2026",
       name: "Repo Picks — GitHub 好 repo 推薦",
       summary: "以繁體中文介紹我挑選的 GitHub 開源專案，說明用途與挑選理由，可搜尋、依分類篩選並依 Stars 或名稱排序；透過 GitHub Actions 每天自動更新清單並重新部署。",
       highlights: [
@@ -594,6 +600,7 @@ export const resumeData = {
     },
     {
       slug: "japan-taiwan-ex",
+      year: "2026",
       name: "Japan & Taiwan Ex 日台旅跑等級",
       summary: "跑者用的雙地圖記錄工具，並排顯示台灣 22 縣市與日本 47 都道府縣，標記在各地跑過的距離等級。",
       highlights: [
@@ -609,6 +616,7 @@ export const resumeData = {
     },
     {
       slug: "webp-image-converter",
+      year: "2025",
       name: "WebP Image Converter",
       summary: "將 WebP 圖片轉換為 JPG 的 Python 小工具。",
       highlights: [

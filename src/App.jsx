@@ -5,6 +5,7 @@ import { Collapse, HobbyPage, hasUrl } from './Hobby'
 
 const { personal, experience, skills, projects, companyProjects, sideProjects, education, contact } = resumeData
 const experienceById = new Map(experience.map((e) => [e.id, e]))
+sideProjects.sort((a, b) => b.year.localeCompare(a.year))
 
 const ROLE_COLORS = {
   RD: '#3b4a6b',
@@ -135,7 +136,7 @@ function SideProjectList() {
       <div className="project-grid company-group">
         {sideProjects.map((p) => (
           <a key={p.slug} href={`#/side/${p.slug}`} className="project project-link" style={{ '--project-color': p.color }}>
-            <strong>{p.name}</strong>
+            <strong>{p.name}</strong> <span className="muted small">{p.year}</span>
             <p className="desc">{p.summary}</p>
           </a>
         ))}
@@ -188,6 +189,7 @@ function companyMeta(p) {
 function sideMeta(p) {
   return (
     <div className="links small">
+      <span className="muted">{p.year}</span>
       {hasUrl(p.github) && <a href={p.github} target="_blank" rel="noopener noreferrer">GitHub ↗</a>}
       {hasUrl(p.demo) && <a href={p.demo} target="_blank" rel="noopener noreferrer">Demo ↗</a>}
     </div>
