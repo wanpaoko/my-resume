@@ -131,9 +131,9 @@ export const resumeData = {
       period: "2008 — 2010",
       location: "台灣",
       type: "全職",
-      description: "以資安產業新鮮人之姿加入某公司，負責 PC-cillin 中 Pro Toolbar 瀏覽器安全工具列的品質驗證。",
+      description: "以資安產業新鮮人之姿加入某公司，負責 Browser Extension 瀏覽器安全擴充功能的品質驗證。",
       achievements: [
-        "負責 PC-cillin Pro Toolbar 的 Search Result Detection 與 URL Detection 功能測試",
+        "負責 Browser Extension 的 Search Result Detection 與 URL Detection 功能測試",
         "驗證 IE、Firefox 兩種瀏覽器的支援與相容性",
         "建立系統化的測試案例設計與缺陷追蹤流程",
       ],
@@ -228,8 +228,8 @@ export const resumeData = {
     },
     {
       id: 5,
-      name: "PC-cillin Pro Toolbar",
-      description: "負責 PC-cillin 瀏覽器安全工具列的測試，涵蓋 Search Result Detection、URL Detection，並支援 IE、Firefox。",
+      name: "Browser Extension",
+      description: "負責瀏覽器安全擴充功能的測試，涵蓋 Search Result Detection、URL Detection，並支援 IE、Firefox。",
       image: null,
       tags: ["Browser Extension", "URL Detection", "QA", "Windows"],
       github: "",
@@ -486,10 +486,10 @@ export const resumeData = {
     },
     {
       slug: "pc-cillin-pro-toolbar",
-      name: "PC-cillin Pro Toolbar",
+      name: "Browser Extension",
       experienceId: 7,
       roles: ["QA"],
-      summary: "PC-cillin 防毒軟體中的瀏覽器安全工具列，在瀏覽與搜尋時偵測惡意網站。",
+      summary: "防毒軟體中的瀏覽器安全擴充功能，在瀏覽與搜尋時偵測惡意網站。",
       highlights: [
         "測試 Search Result Detection：在搜尋結果頁標示網站的安全性",
         "測試 URL Detection：偵測並阻擋瀏覽中的惡意連結",
