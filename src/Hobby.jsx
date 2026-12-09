@@ -89,7 +89,7 @@ function Running() {
     byYear.get(y).push(r)
   }
   const years = [...byYear.keys()].reverse()
-  const [openYear, setOpenYear] = useState(years[0])
+  const [openYear, setOpenYear] = useState(null)
   const halfPB = records
     .filter((r) => r.distance === '半馬' && r.time)
     .reduce((best, r) => (!best || r.time < best.time ? r : best), null)
