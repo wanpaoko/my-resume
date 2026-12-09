@@ -147,6 +147,9 @@ footer { text-align: center; margin-top: 28px; }
 
 .nav { margin-bottom: 20px; }
 .nav .tab { text-decoration: none; }
+.section-nav { position: sticky; top: 0; z-index: 5; padding: 8px 0; background: var(--bg); }
+.section-nav .tab { cursor: pointer; }
+[id^="hobby-"] { scroll-margin-top: 56px; }
 .more-link { display: inline-block; margin-top: 14px; }
 
 .company-group { margin-top: 20px; }

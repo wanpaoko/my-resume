@@ -26,7 +26,7 @@ export const hasUrl = (u) => Boolean(u) && u !== '****'
 function Hiking() {
   const { intro, records } = hobbies.hiking
   return (
-    <section className="card">
+    <section className="card" id="hobby-hiking">
       <h2>⛰️ 登山</h2>
       <p className="bio">{intro}</p>
       <h3 className="sub-head">台灣百岳 <span className="muted small">{hobbies.taiwanBaiyue.length} 座</span></h3>
@@ -53,7 +53,7 @@ function Freediving() {
     byArea.get(r.location).push(r.name)
   }
   return (
-    <section className="card">
+    <section className="card" id="hobby-freediving">
       <h2>🤿 自由浮潛 <span className="muted small">{records.length} 個浮潛點</span></h2>
       {intro && <p className="bio">{intro}</p>}
       <div className="pool-regions">
@@ -71,7 +71,7 @@ function Freediving() {
 function ToyokoInn() {
   const { intro, hotels } = hobbies.toyokoInn
   return (
-    <section className="card">
+    <section className="card" id="hobby-toyoko">
       <h2>🏨 東橫INN <span className="muted small">{hotels.length} 間</span></h2>
       <p className="bio">{intro}</p>
       <div className="pool-chips">
@@ -95,7 +95,7 @@ function Running() {
     .filter((r) => r.distance === '半馬' && r.time)
     .reduce((best, r) => (!best || r.time < best.time ? r : best), null)
   return (
-    <section className="card">
+    <section className="card" id="hobby-running">
       <h2>🏃 路跑</h2>
       <p className="bio">{intro}{hasUrl(link?.href) && <> <a href={link.href} target="_blank" rel="noopener noreferrer">{link.label} ↗</a></>}</p>
       {halfPB && (
@@ -165,7 +165,7 @@ function Swimming() {
   const closed = taiwan.reduce((n, r) => n + r.pools.filter(isClosed).length, 0)
   const others = otherCountries.map((c) => ({ name: c.name, location: c.country }))
   return (
-    <section className="card">
+    <section className="card" id="hobby-swimming">
       <h2>🏊 游泳</h2>
       <p className="bio">{intro}</p>
       <h3 className="sub-head">台灣游泳池 <span className="muted small">共 {taiwanPoolCount} 座，其中 {closed} 座已關閉</span></h3>
@@ -221,7 +221,7 @@ function Travel() {
   const [selected, setSelected] = useState(null)
   const info = selected && LEVELS.find((l) => l.level === prefLevel(selected))
   return (
-    <section className="card">
+    <section className="card" id="hobby-travel">
       <h2>🗾 旅遊 <span className="muted small">制縣等級 {prefScore}</span></h2>
       <p className="bio">{intro}</p>
       <div className="pref-map" onMouseLeave={() => setSelected(null)}>
@@ -259,6 +259,29 @@ function Travel() {
         </div>
       </div>
     </section>
+  )
+}
+
+const SECTIONS = [
+  ['hobby-hiking', '⛰️ 登山'],
+  ['hobby-swimming', '🏊 游泳'],
+  ['hobby-running', '🏃 路跑'],
+  ['hobby-freediving', '🤿 自由浮潛'],
+  ['hobby-travel', '🗾 旅遊'],
+  ['hobby-toyoko', '🏨 東橫INN'],
+]
+
+// 路由用 hash（#/hobby），所以不用 href="#id"，改用 scrollIntoView
+function SectionNav() {
+  const hasFreediving = hobbies.freediving.intro || hobbies.freediving.records.length > 0
+  return (
+    <nav className="tabs section-nav">
+      {SECTIONS.filter(([id]) => id !== 'hobby-freediving' || hasFreediving).map(([id, label]) => (
+        <button key={id} type="button" className="tab" onClick={() => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })}>
+          {label}
+        </button>
+      ))}
+    </nav>
   )
 }
 
@@ -306,6 +329,7 @@ export function HobbyPage() {
           <div key={s.label} className="stat"><div className="stat-value">{s.value}</div><div className="muted small">{s.label}</div></div>
         ))}
       </div>
+      <SectionNav />
       <div className="layout">
         <div className="col">
           <Hiking />
