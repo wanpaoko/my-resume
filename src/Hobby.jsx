@@ -268,7 +268,7 @@ export function HobbyPage() {
     { label: '路跑場次', value: runs.length },
     { label: '半馬以上', value: halfOrLonger },
     { label: '全馬', value: count('全馬') },
-    { label: `跑齡（${runs[0].date.slice(0, 4)} 起）`, value: `${new Date().getFullYear() - Number(runs[0].date.slice(0, 4))} 年` },
+    { label: "跑齡", value: `${new Date().getFullYear() - Number(runs[0].date.slice(0, 4))} 年` },
     { label: '台灣百岳', value: hobbies.taiwanBaiyue.length },
     { label: '日本登山', value: hobbies.hiking.records.length },
     { label: '游泳地點', value: taiwanPoolCount + japanPools.length + openWater.length + otherCountries.length },
