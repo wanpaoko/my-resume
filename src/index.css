@@ -168,7 +168,7 @@ footer { text-align: center; margin-top: 28px; }
 }
 .detail .roles { margin-bottom: 6px; }
 
-.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin-bottom: 20px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 12px; margin-bottom: 20px; }
 .stat { background: var(--card); border: 1px solid var(--border); border-radius: 6px; padding: 14px 16px; text-align: center; }
 .stat-value { font-family: 'Noto Serif TC', serif; font-size: 1.6rem; font-weight: 700; color: var(--accent); }
 
@@ -192,7 +192,7 @@ footer { text-align: center; margin-top: 28px; }
 .place-list li { padding: 3px 0; border-bottom: 1px solid var(--border); }
 .place-list li:last-child { border-bottom: none; }
 
-.totals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 12px; }
+.totals { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 12px; }
 @media (max-width: 600px) { .totals { grid-template-columns: 1fr; } }
 .total { padding: 18px 16px; border-top: 3px solid var(--accent); }
 .total .stat-value { font-size: 2rem; }

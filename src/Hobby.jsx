@@ -209,27 +209,28 @@ const TILES = [
   ['沖縄', 1, 14],
 ]
 
+const prefLevel = (name) => hobbies.travel.prefectures[name] ?? 0
+const prefScore = TILES.reduce((n, [name]) => n + prefLevel(name), 0)
+
 function Travel() {
-  const { intro, prefectures } = hobbies.travel
-  const levelOf = (name) => prefectures[name] ?? 0
-  const score = TILES.reduce((n, [name]) => n + levelOf(name), 0)
+  const { intro } = hobbies.travel
   const [selected, setSelected] = useState(null)
-  const info = selected && LEVELS.find((l) => l.level === levelOf(selected))
+  const info = selected && LEVELS.find((l) => l.level === prefLevel(selected))
   return (
     <section className="card">
-      <h2>🗾 旅遊 <span className="muted small">制縣等級 {score}</span></h2>
+      <h2>🗾 旅遊 <span className="muted small">制縣等級 {prefScore}</span></h2>
       <p className="bio">{intro}</p>
       <div className="pref-map" onMouseLeave={() => setSelected(null)}>
           {TILES.map(([name, col, row, w = 1, h = 1]) => (
             <button
               key={name}
               type="button"
-              className={`pref lv-${levelOf(name)}${selected === name ? ' pref-active' : ''}`}
+              className={`pref lv-${prefLevel(name)}${selected === name ? ' pref-active' : ''}`}
               style={{ gridColumn: `${col} / span ${w}`, gridRow: `${row} / span ${h}` }}
               onMouseEnter={() => setSelected(name)}
               onFocus={() => setSelected(name)}
               onClick={() => setSelected(name)}
-              aria-label={`${name}：等級 ${levelOf(name)}`}
+              aria-label={`${name}：等級 ${prefLevel(name)}`}
             >
               {name}
             </button>
@@ -241,7 +242,7 @@ function Travel() {
           </p>
           <ul className="legend">
             {LEVELS.map((l) => {
-              const n = TILES.filter(([name]) => levelOf(name) === l.level).length
+              const n = TILES.filter(([name]) => prefLevel(name) === l.level).length
               return (
                 <li key={l.level}>
                   <span className={`swatch lv-${l.level}`} />
@@ -272,6 +273,7 @@ export function HobbyPage() {
     { label: '台灣百岳', value: hobbies.taiwanBaiyue.length },
     { label: '日本登山', value: hobbies.hiking.records.length },
     { label: '游泳地點', value: taiwanPoolCount + japanPools.length + openWater.length + otherCountries.length },
+    { label: '制縣等級', value: prefScore },
     { label: '東橫INN', value: hobbies.toyokoInn.hotels.length },
   ]
   return (
@@ -284,6 +286,11 @@ export function HobbyPage() {
             <div className="muted small">{t.label}累積里程</div>
           </div>
         ))}
+        <div className="stat total">
+          <div className="total-icon" aria-hidden="true">🌏</div>
+          <div className="stat-value">{hobbies.travel.countries} <span className="unit">國</span></div>
+          <div className="muted small">旅遊國家</div>
+        </div>
       </div>
       <div className="stats">
         {stats.map((s) => (
