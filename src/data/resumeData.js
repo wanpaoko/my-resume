@@ -485,7 +485,7 @@ export const resumeData = {
       color: "#a8667a",
     },
     {
-      slug: "pc-cillin-pro-toolbar",
+      slug: "browser-extension",
       name: "Browser Extension",
       experienceId: 7,
       roles: ["QA"],
