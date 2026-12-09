@@ -5,7 +5,7 @@ export const hobbies = {
   totals: [
     { label: "路跑", icon: "🏃", km: 7456 },
     { label: "自行車", icon: "🚴", km: 8611 },
-    { label: "游泳", icon: "🏊", km: 2200 },
+    { label: "游泳", icon: "🏊", km: 2201 },
   ],
   hiking: {
     intro: "台灣百岳已完成 17 座，也喜歡到日本爬山，從東北的八甲田山、藏王，到登頂富士山。",
