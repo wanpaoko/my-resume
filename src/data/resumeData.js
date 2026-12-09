@@ -68,7 +68,7 @@ export const resumeData = {
       period: "2018 — 2021",
       location: "台灣",
       type: "全職",
-      description: "帶領 QA 團隊驗證以傳統機器學習偵測網路攻擊的 Network Behavior Analysis，該技術後來整合進 某公司 Home Network Security（Diamond）。",
+      description: "帶領 QA 團隊驗證以傳統機器學習偵測網路攻擊的 Network Behavior Analysis，該技術後來整合進 某公司 Home Network Security。",
       achievements: [
         "主導 Network Behavior Analysis 產品的測試策略規劃與執行",
         "驗證 Neond daemon 收集 NetFlow 並於 AWS 端以 One-Class SVM、HBOS 等模型進行異常偵測的完整流程",
@@ -385,7 +385,7 @@ export const resumeData = {
       name: "Network Behavior Analysis",
       experienceId: 3,
       roles: ["QA"],
-      summary: "以傳統機器學習偵測網路攻擊的技術，原本規劃為獨立的消費者產品，後來整合進 某公司 Home Network Security（Diamond），成為專門的 Neond daemon。",
+      summary: "以傳統機器學習偵測網路攻擊的技術，原本規劃為獨立的消費者產品，後來整合進 某公司 Home Network Security，成為專門的 Neond daemon。",
       highlights: [
         "主導產品的測試策略規劃與執行",
         "驗證 Neond daemon 收集 NetFlow 格式網路流量資料的正確性",
