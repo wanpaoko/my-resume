@@ -192,7 +192,7 @@ footer { text-align: center; margin-top: 28px; }
 .place-list li { padding: 3px 0; border-bottom: 1px solid var(--border); }
 .place-list li:last-child { border-bottom: none; }
 
-.totals { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 12px; }
+.totals { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 12px; }
 @media (max-width: 600px) { .totals { grid-template-columns: 1fr; } }
 .total { padding: 18px 16px; border-top: 3px solid var(--accent); }
 .total .stat-value { font-size: 2rem; }

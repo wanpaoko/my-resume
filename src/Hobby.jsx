@@ -33,6 +33,10 @@ function Hiking() {
       <div className="pool-chips">
         {hobbies.taiwanBaiyue.map((m) => <span key={m.name} className="pool">{m.name}</span>)}
       </div>
+      <h3 className="sub-head">台灣小百岳 <span className="muted small">{hobbies.taiwanXiaobaiyue.length} 座</span></h3>
+      <div className="pool-chips">
+        {hobbies.taiwanXiaobaiyue.map((name) => <span key={name} className="pool">{name}</span>)}
+      </div>
       <h3 className="sub-head">日本百名山 <span className="muted small">{records.length} 座</span></h3>
       <div className="pool-chips">
         {records.map((r) => <span key={r.name} className="pool">{r.name}</span>)}
@@ -290,6 +294,11 @@ export function HobbyPage() {
           <div className="total-icon" aria-hidden="true">🌏</div>
           <div className="stat-value">{hobbies.travel.countries} <span className="unit">國</span></div>
           <div className="muted small">旅遊國家</div>
+        </div>
+        <div className="stat total">
+          <div className="total-icon" aria-hidden="true">⛰️</div>
+          <div className="stat-value">{hobbies.taiwanXiaobaiyue.length} <span className="unit">座</span></div>
+          <div className="muted small">台灣小百岳</div>
         </div>
       </div>
       <div className="stats">
