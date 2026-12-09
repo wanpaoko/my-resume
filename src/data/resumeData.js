@@ -117,7 +117,7 @@ export const resumeData = {
       type: "全職",
       description: "加入內部孵化團隊 Incubation Team，參與密碼管理器、隨身碟防護與工控離線掃毒等新產品線從零到一的開發與驗證。",
       achievements: [
-        "參與 DirectPass 密碼管理器研發測試，涵蓋 Windows、Mac、iOS、Android 與瀏覽器擴充功能",
+        "參與 某公司 密碼管理器研發測試，涵蓋 Windows、Mac、iOS、Android 與瀏覽器擴充功能",
         "負責 TMUS（某公司 USB Security）隨身碟防護產品線測試，包含 AutoRun 自啟動保護，以及與創見（Transcend）合作、取得專利的 Read/Write 保護版本",
         "測試 Portable Security 工控環境 USB 離線掃毒工具與主控台結果回收流程",
         "在新創環境中快速迭代，累積敏捷開發實戰經驗",
@@ -311,7 +311,7 @@ export const resumeData = {
       color: "#7d6787",
     },
     {
-      slug: "kaleida",
+      slug: "project-c",
       name: "Project C",
       experienceId: 1,
       roles: ["RD", "QA", "Automation"],
@@ -324,7 +324,7 @@ export const resumeData = {
       color: "#4d5b7c",
     },
     {
-      slug: "omni",
+      slug: "project-d",
       name: "Project D（AI Protection）",
       experienceId: 1,
       roles: ["RD", "QA", "Automation"],
@@ -339,7 +339,7 @@ export const resumeData = {
       color: "#3b4a6b",
     },
     {
-      slug: "warpdrive",
+      slug: "project-a",
       name: "Project A 資料平台",
       experienceId: 2,
       roles: ["Data Engineer"],
@@ -353,7 +353,7 @@ export const resumeData = {
       color: "#4a6a86",
     },
     {
-      slug: "ctds",
+      slug: "project-b",
       name: "Project B（Connect and Docs）平台",
       experienceId: 2,
       roles: ["Data Engineer"],
@@ -441,13 +441,13 @@ export const resumeData = {
       color: "#6b8455",
     },
     {
-      slug: "directpass",
-      name: "DirectPass 密碼管理器",
+      slug: "password-manager",
+      name: "某公司 密碼管理器",
       experienceId: 6,
       roles: ["QA"],
       summary: "Incubation Team 從零到一打造的跨平台密碼管理器，提供密碼管理、Security Note 與自動產生合規密碼等功能，支援 Windows、Mac、iOS、Android，並提供瀏覽器擴充功能。",
       highlights: [
-        "參與 DirectPass 研發與測試",
+        "參與某公司密碼管理器研發與測試",
         "測試核心功能：密碼管理、Security Note（安全筆記）、自動產生符合規則的密碼",
         "驗證 Windows、Mac、iOS、Android 四個平台的功能與相容性",
         "測試瀏覽器擴充功能",
