@@ -85,7 +85,7 @@ export const resumeData = {
       period: "2015 — 2018",
       location: "台灣",
       type: "全職",
-      description: "負責 IoT 資安 SDK Atom 的品質保證，建立 IoT 裝置測試方法論；Atom 後來轉型至某公司車用資安子公司 VicOne。",
+      description: "負責 IoT 資安 SDK Atom 的品質保證，建立 IoT 裝置測試方法論；Atom 後來轉型至某公司車用資安子公司。",
       achievements: [
         "主導 Atom（RTOS / 家用 IoT 資安 SDK）的完整測試生命週期管理",
         "建立 IoT 裝置相容性測試環境，涵蓋多種硬體平台",
@@ -402,14 +402,14 @@ export const resumeData = {
       name: "Atom（IoT 資安 SDK）",
       experienceId: 4,
       roles: ["QA"],
-      summary: "原本設計給 RTOS 與家用 IoT 裝置整合的資安 SDK，後來轉型至某公司車用資安子公司 VicOne。",
+      summary: "原本設計給 RTOS 與家用 IoT 裝置整合的資安 SDK，後來轉型至某公司車用資安子公司。",
       highlights: [
         "主導 Atom 的完整測試生命週期管理",
         "驗證 SDK 在 RTOS 與家用 IoT 裝置上的整合與運作",
         "建立涵蓋多種硬體平台的 IoT 裝置相容性測試環境",
         "制定 IoT 資安測試標準流程，提升產品穩定性",
       ],
-      tags: ["IoT", "RTOS", "SDK", "VicOne", "Security Testing", "Embedded Systems", "Automation"],
+      tags: ["IoT", "RTOS", "SDK", "Security Testing", "Embedded Systems", "Automation"],
       color: "#4a7468",
     },
     {
