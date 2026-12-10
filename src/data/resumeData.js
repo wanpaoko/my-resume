@@ -462,6 +462,12 @@ export const resumeData = {
       experienceId: 6,
       roles: ["QA"],
       summary: "專門保護隨身碟的產品線，插入電腦時透過 AutoRun 自動啟動，保護隨身碟不受惡意程式感染；與創見（Transcend）合作的 Read/Write 保護版本取得專利。",
+      flow: [
+        { icon: "💾", title: "插入隨身碟", desc: "隨身碟接上 Windows 電腦" },
+        { icon: "▶️", title: "AutoRun 自動啟動", desc: "隨身碟內的防護程式自動執行" },
+        { icon: "🔍", title: "掃描惡意程式", desc: "檢查隨身碟內與寫入的檔案" },
+        { icon: "🔒", title: "Read/Write 保護", desc: "控管讀寫權限，阻擋惡意程式寫入" },
+      ],
       highlights: [
         "負責 USB Security 產品線的品質驗證",
         "驗證透過 AutoRun 自啟動的隨身碟保護機制",

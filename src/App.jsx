@@ -164,6 +164,17 @@ function ProjectDetail({ items, slug, base, backLabel, workLabel, children }) {
       <h2 className="detail-title">{p.name}</h2>
       {children(p)}
       <p className="bio detail-summary">{p.summary}</p>
+      {p.flow?.length > 0 && (
+        <ol className="flow" aria-label="運作流程">
+          {p.flow.map((s) => (
+            <li key={s.title} className="flow-step" style={{ '--project-color': p.color }}>
+              <div className="flow-icon" aria-hidden="true">{s.icon}</div>
+              <strong>{s.title}</strong>
+              <span className="muted small">{s.desc}</span>
+            </li>
+          ))}
+        </ol>
+      )}
       <h3>{workLabel}</h3>
       <ul>{p.highlights.map((h) => <li key={h}>{h}</li>)}</ul>
       {p.performance?.length > 0 && (
