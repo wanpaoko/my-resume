@@ -405,6 +405,9 @@ export const resumeData = {
         "與資料科學團隊協作，制定模型效能評估標準",
         "降低產品上線後的誤判率與資安漏洞風險",
       ],
+      performance: [
+        "以自動化程式模擬形式創造測試封包，避免真實攻擊",
+      ],
       tags: ["Machine Learning", "One-Class SVM", "HBOS", "Anomaly Detection", "NetFlow", "AWS", "Home Network Security", "QA Automation", "Python"],
       color: "#5b8a8f",
     },
