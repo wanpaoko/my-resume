@@ -482,6 +482,12 @@ export const resumeData = {
       experienceId: 6,
       roles: ["QA"],
       summary: "給工控環境使用的離線掃毒工具，以 USB 形式插上即可掃描，不需安裝也不需連網；主要客戶包含台積電與銀行 ATM。",
+      flow: [
+        { icon: "💻", title: "更新病毒碼", desc: "在連網電腦上透過主控台更新 USB 掃描工具" },
+        { icon: "🔌", title: "插上工控電腦", desc: "免安裝、免連網，插入即開始掃描" },
+        { icon: "🛡️", title: "離線掃描與清除", desc: "在封閉環境中偵測並清除惡意程式" },
+        { icon: "📊", title: "主控台檢視結果", desc: "掃描記錄帶回 Management Console 彙整" },
+      ],
       highlights: [
         "測試 USB 插入即掃描的離線掃毒流程",
         "驗證掃描結果帶回主控台（Management Console）檢視的流程",
