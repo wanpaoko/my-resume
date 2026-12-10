@@ -12,7 +12,7 @@ export const resumeData = {
     subtitle: "個性開朗，喜歡面對新鮮事物及挑戰，擅長團隊協作與人際溝通",
     location: "****",
     website: "",
-    blog: "****",
+    blog: "https://wanpaoko.blogspot.com/",
     github: "****",
     linkedin: "https://www.linkedin.com/in/jim-ko-9b26272aa/",
     avatar: null,
