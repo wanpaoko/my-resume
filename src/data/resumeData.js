@@ -449,6 +449,12 @@ export const resumeData = {
       experienceId: 6,
       roles: ["QA"],
       summary: "Incubation Team 從零到一打造的跨平台密碼管理器，提供密碼管理、Security Note 與自動產生合規密碼等功能，支援 Windows、Mac、iOS、Android，並提供瀏覽器擴充功能。",
+      flow: [
+        { icon: "🔑", title: "在一個平台登入", desc: "在任一裝置或瀏覽器登入網站" },
+        { icon: "💾", title: "自動記憶密碼", desc: "自動儲存這組帳號密碼" },
+        { icon: "🔄", title: "跨平台同步", desc: "同步到 Windows、Mac、iOS、Android 與瀏覽器" },
+        { icon: "⚡", title: "自動登入", desc: "在其他平台開啟同一網站時自動填入並登入" },
+      ],
       highlights: [
         "參與某公司密碼管理器研發與測試",
         "測試核心功能：密碼管理、Security Note（安全筆記）、自動產生符合規則的密碼",
