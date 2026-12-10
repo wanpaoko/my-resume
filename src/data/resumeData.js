@@ -495,6 +495,10 @@ export const resumeData = {
         "測試 URL Detection：偵測並阻擋瀏覽中的惡意連結",
         "驗證 IE、Firefox 兩種瀏覽器的支援與相容性",
       ],
+      performance: [
+        "了解各 Browser 的 DOM 結構，提出設計及 Debug 改善方案",
+        "從理解程式功能進行驗證測試",
+      ],
       tags: ["Browser Extension", "URL Detection", "IE", "Firefox", "Windows", "QA"],
       color: "#b5472f",
     },

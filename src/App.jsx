@@ -166,6 +166,12 @@ function ProjectDetail({ items, slug, base, backLabel, workLabel, children }) {
       <p className="bio detail-summary">{p.summary}</p>
       <h3>{workLabel}</h3>
       <ul>{p.highlights.map((h) => <li key={h}>{h}</li>)}</ul>
+      {p.performance?.length > 0 && (
+        <>
+          <h3>表現</h3>
+          <ul>{p.performance.map((h) => <li key={h}>{h}</li>)}</ul>
+        </>
+      )}
       <h3>技術與領域</h3>
       <div className="tags">{p.tags.map((t) => <span key={t} className="tag">{t}</span>)}</div>
       <div className="pager">
