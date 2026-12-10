@@ -234,8 +234,9 @@ footer { text-align: center; margin-top: 28px; }
 .legend li:last-child { border-bottom: none; }
 .legend .period { margin-left: auto; }
 .swatch { width: 18px; height: 12px; border-radius: 2px; border: 1px solid rgba(42, 39, 36, 0.18); flex-shrink: 0; }
-.flow { list-style: none; padding: 0; margin: 4px 0 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 28px; }
+.flow { list-style: none; padding: 0; margin: 4px 0 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 28px; }
 .flow-step { position: relative; display: flex; flex-direction: column; gap: 4px; padding: 14px 12px; text-align: center; background: var(--bg); border: 1px solid var(--border); border-top: 3px solid var(--project-color, var(--accent)); border-radius: 6px; }
 .flow-step:not(:last-child)::after { content: '→'; position: absolute; right: -22px; top: 50%; transform: translateY(-50%); color: var(--muted); font-size: 1.1rem; }
 .flow-icon { font-size: 1.6rem; line-height: 1; }
 @media (max-width: 600px) { .flow-step:not(:last-child)::after { content: '↓'; right: 50%; top: auto; bottom: -24px; transform: translateX(50%); } }
+.flow-notes { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: -8px 0 20px; }

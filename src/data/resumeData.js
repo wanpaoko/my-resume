@@ -386,6 +386,17 @@ export const resumeData = {
       experienceId: 3,
       roles: ["QA"],
       summary: "以傳統機器學習偵測網路攻擊的技術，原本規劃為獨立的消費者產品，後來整合進 某公司 Home Network Security，成為專門的 Neond daemon。",
+      flow: [
+        { icon: "📡", title: "側錄網路封包", desc: "Neond daemon 在家用網路側錄封包" },
+        { icon: "🧾", title: "轉成 NetFlow", desc: "彙整為 5-tuple（來源／目的 IP、Port、協定）格式" },
+        { icon: "☁️", title: "上傳雲端", desc: "傳到 AWS 觸發異常偵測" },
+        { icon: "🧠", title: "異常偵測", desc: "One-Class SVM、HBOS 等傳統 ML 模型" },
+        { icon: "📱", title: "手機通知報告", desc: "偵測結果推送到手機" },
+      ],
+      flowNotes: {
+        title: "偵測類型",
+        items: ["來源異常", "流量異常", "已知惡意形式及 fingerprint"],
+      },
       highlights: [
         "主導產品的測試策略規劃與執行",
         "驗證 Neond daemon 收集 NetFlow 格式網路流量資料的正確性",

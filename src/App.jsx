@@ -175,6 +175,12 @@ function ProjectDetail({ items, slug, base, backLabel, workLabel, children }) {
           ))}
         </ol>
       )}
+      {p.flowNotes && (
+        <p className="flow-notes small">
+          <strong>{p.flowNotes.title}</strong>
+          {p.flowNotes.items.map((n) => <span key={n} className="tag">{n}</span>)}
+        </p>
+      )}
       <h3>{workLabel}</h3>
       <ul>{p.highlights.map((h) => <li key={h}>{h}</li>)}</ul>
       {p.performance?.length > 0 && (
