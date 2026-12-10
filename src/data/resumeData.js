@@ -409,6 +409,9 @@ export const resumeData = {
         "建立涵蓋多種硬體平台的 IoT 裝置相容性測試環境",
         "制定 IoT 資安測試標準流程，提升產品穩定性",
       ],
+      performance: [
+        "從零開始設計測試流程及自動化測試",
+      ],
       tags: ["IoT", "RTOS", "SDK", "Security Testing", "Embedded Systems", "Automation"],
       color: "#4a7468",
     },
